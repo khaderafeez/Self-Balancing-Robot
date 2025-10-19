@@ -17,11 +17,11 @@ A self-balancing robot that maintains upright position using sensor fusion and P
 ## 🔄 Working Process
 ### Balance Control System
 The robot uses a sophisticated balance control mechanism:
-![Balance Process](BALANCE_PROCESS.jpg)
+![Balance Process](Balancing_process.jpg)
 
 ### PID Control Implementation
 The stability is maintained through PID (Proportional-Integral-Derivative) control:
-![PID Process](PID_PROCESS.jpg)
+![PID Process](PID_process.jpg)
 
 ## ⚙️ Key Features
 - Real-time balance maintenance
